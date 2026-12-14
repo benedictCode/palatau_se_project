@@ -1,0 +1,12 @@
+{
+  "name": "uum-consult",
+  "version": "1.0.0-d3",
+  "private": true,
+  "engines": { "node": ">=24.15.0" },
+  "scripts": {
+    "test": "tsx --test tests/authentication.test.mts"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15"
+  }
+}
